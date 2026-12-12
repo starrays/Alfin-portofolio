@@ -427,7 +427,7 @@ function initCaseStudyModal() {
       repoUrl: "https://github.com/starrays/EasyGo"
     },
     starrays: {
-      title: "starrays \u2013 Modular LEGO & Math Portfolio",
+      title: "starrays \u2013 Portofolio Website",
       role: "Personal Design System & Vanilla JS Engineering // 2026",
       summary:
         "Engineered a zero-dependency web portfolio uniting modular 3D LEGO brick tactility, Light/Dark Color Hunt theming, interactive trigonometry, and official certificate verification.",
@@ -437,7 +437,7 @@ function initCaseStudyModal() {
         "Built-in Certificate Preview Modal supporting both high-resolution PNG/JPEG images and embedded PDF documents."
       ],
       demoUrl: "#top",
-      repoUrl: "https://github.com/starrays"
+      repoUrl: "https://github.com/starrays/Alfin-portofolio"
     }
   };
 
